@@ -16,7 +16,6 @@ AutoChainer is an automatic DA technique suitable for stroke-based data, that co
 
 This method improves recognition performance while maintaining visual fidelity and offering flexible customization.
 
----
 
 ## Repository Status
 
